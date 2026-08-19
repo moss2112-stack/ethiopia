@@ -1,0 +1,251 @@
+:root {
+    --ink: #22313f;
+    --muted: #5d6975;
+    --line: #d8e0e6;
+    --paper: #ffffff;
+    --mist: #f5f7f2;
+    --forest: #2f684f;
+    --gold: #c28f3c;
+    --clay: #a9553a;
+    --nav: #17232f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+    background: var(--mist);
+    color: var(--ink);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+.site-header {
+    background: var(--nav);
+    color: #fff;
+}
+
+.topbar {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 18px 20px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 0 20px 16px;
+}
+
+.nav a {
+    padding: 9px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #eef4f2;
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+}
+
+.nav a:hover,
+.nav a.active {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.hero {
+    min-height: 390px;
+    color: #fff;
+    display: grid;
+    align-items: end;
+    background:
+        linear-gradient(180deg, rgba(18, 29, 40, 0.18), rgba(18, 29, 40, 0.82)),
+        var(--hero-image);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 84px 20px 48px;
+}
+
+.hero h1 {
+    max-width: 780px;
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0;
+    font-size: 1.15rem;
+    color: #f3f1e8;
+}
+
+.page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 34px 20px 48px;
+}
+
+.section {
+    margin: 0 0 34px;
+}
+
+.section h2 {
+    margin: 0 0 14px;
+    color: var(--forest);
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+.section h3 {
+    margin: 0 0 10px;
+    color: var(--clay);
+    font-size: 1.25rem;
+}
+
+.lead {
+    font-size: 1.08rem;
+    color: var(--muted);
+}
+
+.split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+    gap: 28px;
+    align-items: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(23, 35, 47, 0.07);
+}
+
+.fact {
+    border-left: 4px solid var(--gold);
+}
+
+.media {
+    overflow: hidden;
+    border-radius: 8px;
+    background: #e7ece8;
+    border: 1px solid var(--line);
+}
+
+.media img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.media figcaption {
+    padding: 10px 12px;
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 0.92rem;
+    text-align: center;
+}
+
+.timeline {
+    display: grid;
+    gap: 16px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 18px;
+    padding: 18px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.date-pill {
+    color: #fff;
+    background: var(--forest);
+    border-radius: 6px;
+    padding: 8px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    height: max-content;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+.footer {
+    background: var(--nav);
+    color: #eef4f2;
+    text-align: center;
+    padding: 22px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer a {
+    color: #ffdca3;
+}
+
+@media (max-width: 760px) {
+    .topbar {
+        display: block;
+        text-align: center;
+    }
+
+    .nav {
+        padding-top: 10px;
+    }
+
+    .nav a {
+        flex: 1 1 42%;
+        text-align: center;
+    }
+
+    .split,
+    .grid,
+    .timeline-item {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 330px;
+    }
+}
